@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+.myclass {
+    background-image: url(../../public/Image\ \(1\).png);
+    background-color: rgb(201, 252, 218);
+    background-repeat: no-repeat;
+    
+}
+
+.myjobcatagry {
+    background-color: rgba(22, 28, 45, 1);
+}
+
+.myheader {
+    /* From https://css.glass */
+    background: rgba(255, 255, 255, 0.13);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.33);
+}
